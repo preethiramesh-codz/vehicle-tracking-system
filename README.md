@@ -59,6 +59,7 @@ The system detects vehicles from the input video and displays:
 * Confidence score
 * Bounding boxes
 * Total vehicle count
+https://vehicle-tracking-system-mkpyoldvgqpynwpmjjhgtd.streamlit.app/
 
 ## Future Enhancements
 
